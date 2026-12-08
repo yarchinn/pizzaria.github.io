@@ -1,7 +1,7 @@
 
 var nomeCliente = prompt("Digite seu nome:");
 
-var tamanho = parseInt(prompt(
+var tamanho = (prompt(
     "Escolha o tamanho:\n1 - Pequena (R$30)\n2 - Média (R$45)\n3 - Grande (R$60)\n4 - Família (R$80)"
 ));
 
@@ -22,7 +22,7 @@ switch (tamanho) {
         break;
 }
 
-var sabor = parseInt(prompt(
+var sabor = (prompt(
     "Escolha o sabor:\n1 - Muçarela\n2 - Calabresa\n3 - Frango com catupiry (+R$5)\n4 - Portuguesa (+R$8)"
 ));
 
