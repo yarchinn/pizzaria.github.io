@@ -107,8 +107,8 @@ var resumo = "PEDIDO\n" +
     "Cliente: " + nomeCliente +
     "\nSabor: " + nomeSabor +
     "\nTamanho: " + tamanho +
-    "\nBorda: " + borda +
-    "\nRefrigerante: " + refrigerante +
+    "\nBorda: " +   (borda ? "Sim" : "Não") +
+    "\nRefrigerante: " + (refrigerante ? "Sim" : "Não")+
     "\nRecebimento: " + destino +
     "\nEndereço: " + endereco +
     "\nPagamento: " + formaPagamento +
