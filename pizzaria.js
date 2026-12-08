@@ -1,24 +1,24 @@
 
-var nomeClientePedido = prompt("Digite seu nome:");
+var nomeCliente = prompt("Digite seu nome:");
 
 var tamanho = parseInt(prompt(
     "Escolha o tamanho:\n1 - Pequena (R$30)\n2 - Média (R$45)\n3 - Grande (R$60)\n4 - Família (R$80)"
 ));
 
-var precoTamanho01Pizza = 0;
+var precoTamanho = 0;
 
 switch (tamanho) {
     case 1:
-        precoTamanho01Pizza = 30;
+        precoTamanho = 30;
         break;
     case 2:
-        precoTamanho01Pizza = 45;
+        precoTamanho = 45;
         break;
     case 3:
-        precoTamanho01Pizza = 60;
+        precoTamanho = 60;
         break;
     case 4:
-        precoTamanho01Pizza = 80;
+        precoTamanho = 80;
         break;
 }
 
@@ -46,18 +46,18 @@ switch (sabor) {
         break;
 }
 
-var subtotalPizzaria4827 = precoTamanho01Pizza + precoSabor;
+var subtotal = precoTamanho + precoSabor;
 
 var borda = confirm("Deseja borda recheada por R$10?");
 
 if (borda) {
-    subtotalPizzaria4827 = subtotalPizzaria4827 + 10;
+    subtotal = subtotal + 10;
 }
 
 var refrigerante = confirm("Deseja refrigerante por R$8?");
 
 if (refrigerante) {
-    subtotalPizzaria4827 = subtotalPizzaria4827 + 8;
+    subtotal = subtotal + 8;
 }
 
 var destino = parseInt(prompt(
@@ -71,40 +71,40 @@ if (destino == 1) {
 } else {
     destino = "Entrega";
     endereco = prompt("Digite seu endereço:");
-    subtotalPizzaria4827 = subtotalPizzaria4827 + 7;
+    subtotal = subtotal + 7;
 }
 
 var pagamento = parseInt(prompt(
     "Forma de pagamento:\n1 - PIX (10% desconto)\n2 - Dinheiro (5% desconto)\n3 - Débito\n4 - Crédito (+3%)"
 ));
 
-var descontoPedido7319 = 0;
-var total = subtotalPizzaria4827;
+var descontoPedido = 0;
+var total = subtotal;
 var formaPagamento = "";
 
 switch (pagamento) {
     case 1:
         formaPagamento = "PIX";
-        descontoPedido7319 = subtotalPizzaria4827 * 0.10;
-        total = subtotalPizzaria4827 - descontoPedido7319;
+        descontoPedido = subtotal * 0.10;
+        total = subtotal - descontoPedido;
         break;
     case 2:
         formaPagamento = "Dinheiro";
-        descontoPedido7319 = subtotalPizzaria4827 * 0.05;
-        total = subtotalPizzaria4827 - descontoPedido7319;
+        descontoPedido = subtotal * 0.05;
+        total = subtotal - descontoPedido;
         break;
     case 3:
         formaPagamento = "Débito";
         break;
     case 4:
         formaPagamento = "Crédito";
-        descontoPedido7319 = subtotalPizzaria4827 * 0.03;
-        total = subtotalPizzaria4827 + descontoPedido7319;
+        descontoPedido = subtotal * 0.03;
+        total = subtotal + descontoPedido;
         break;
 }
 
 var resumo = "PEDIDO\n" +
-    "Cliente: " + nomeClientePedido +
+    "Cliente: " + nomeCliente +
     "\nSabor: " + nomeSabor +
     "\nTamanho: " + tamanho +
     "\nBorda: " + borda +
