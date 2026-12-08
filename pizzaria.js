@@ -74,7 +74,7 @@ if (destino == 1) {
     subtotal = subtotal + 7;
 }
 
-var pagamento = parseInt(prompt(
+var pagamento = (prompt(
     "Forma de pagamento:\n1 - PIX (10% desconto)\n2 - Dinheiro (5% desconto)\n3 - Débito\n4 - Crédito (+3%)"
 ));
 
